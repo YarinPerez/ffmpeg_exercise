@@ -82,7 +82,11 @@ The motion vector visualization shows:
 
 ![Motion Vector Visualization](Output/motion_vectors/mv_preview.gif)
 
-*Full video: [mv_visualization.mp4](Output/motion_vectors/mv_visualization.mp4) | Preview: [mp4](Output/motion_vectors/mv_preview.mp4)*
+*Full video: [mv_visualization.mp4](Output/motion_vectors/mv_visualization.mp4) | Preview: 
+
+https://github.com/user-attachments/assets/f40acae1-2667-46ff-ba8e-b061830a2e4e
+
+*
 
 #### Sample Frames with Motion Vectors
 
@@ -118,7 +122,11 @@ A semi-transparent red rectangle (200x100 pixels) rotates at the video center:
 
 ![Rotating Rectangle](Output/rotating_rectangle/rotating_preview.gif)
 
-*Full video: [rotating_rect.mp4](Output/rotating_rectangle/rotating_rect.mp4) | Preview: [mp4](Output/rotating_rectangle/rotating_preview.mp4)*
+*Full video: [rotating_rect.mp4](Output/rotating_rectangle/rotating_rect.mp4) | Preview: 
+
+https://github.com/user-attachments/assets/858346ee-67d9-486d-83f4-01cdbc6c8c51
+
+*
 
 ---
 

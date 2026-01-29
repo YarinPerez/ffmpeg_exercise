@@ -1,0 +1,60 @@
+============================================================
+VIDEO ANALYSIS SUMMARY REPORT
+============================================================
+
+FILE INFORMATION
+----------------------------------------
+Filename: 5123969_People_Woman_1920x1080.mp4
+Format: QuickTime / MOV
+Duration: 84.88 seconds
+File Size: 123.64 MB
+Overall Bitrate: 12218 kbps
+
+VIDEO STREAM
+----------------------------------------
+Codec: h264 (H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10)
+Profile: High
+Level: 42
+Resolution: 1920x1080
+Pixel Format: yuv420p
+Color Space: bt709
+Color Primaries: bt709
+Color Transfer: bt709
+Frame Rate: 60000/1001
+Total Frames: 5088
+Video Bitrate: 12078 kbps
+B-frame Depth: 2
+Reference Frames: 1
+
+AUDIO STREAM
+----------------------------------------
+Codec: mp3
+Sample Rate: 48000 Hz
+Channels: 2
+Audio Bitrate: 128 kbps
+
+GOP STRUCTURE
+----------------------------------------
+Total Frames: 5088
+Number of GOPs: 21
+Average GOP Size: 250 frames
+Min GOP Size: 250 frames
+Max GOP Size: 250 frames
+
+FRAME TYPE DISTRIBUTION
+----------------------------------------
+I-frames: 21 (0.41%)
+P-frames: 1282 (25.20%)
+B-frames: 3785 (74.39%)
+
+FRAME PATTERN (first 50 frames)
+----------------------------------------
+IBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPB
+
+FRAME SIZE STATISTICS
+----------------------------------------
+I-frames: avg=224KB, min=99KB, max=281KB
+P-frames: avg=54KB, min=8KB, max=82KB
+B-frames: avg=13KB, min=1KB, max=31KB
+
+============================================================

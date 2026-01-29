@@ -1,0 +1,78 @@
+{
+  "total_frames": 5088,
+  "gop_count": 21,
+  "gop_sizes": [
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250,
+    250
+  ],
+  "avg_gop_size": 250,
+  "min_gop_size": 250,
+  "max_gop_size": 250,
+  "i_frame_count": 21,
+  "p_frame_count": 1282,
+  "b_frame_count": 3785,
+  "i_frame_percentage": 0.41,
+  "p_frame_percentage": 25.2,
+  "b_frame_percentage": 74.39,
+  "frame_pattern_sample": "IBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPBBBPB",
+  "size_statistics": {
+    "I": {
+      "count": 21,
+      "avg_size": 229991,
+      "min_size": 101862,
+      "max_size": 288136
+    },
+    "P": {
+      "count": 1282,
+      "avg_size": 56286,
+      "min_size": 9197,
+      "max_size": 84300
+    },
+    "B": {
+      "count": 3785,
+      "avg_size": 13517,
+      "min_size": 1040,
+      "max_size": 32700
+    }
+  },
+  "i_frame_positions": [
+    0,
+    250,
+    500,
+    750,
+    1000,
+    1250,
+    1500,
+    1750,
+    2000,
+    2250,
+    2500,
+    2750,
+    3000,
+    3250,
+    3500,
+    3750,
+    4000,
+    4250,
+    4500,
+    4750
+  ]
+}

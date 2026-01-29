@@ -1,0 +1,18 @@
+[project]
+name = "ffmpeg-video-analysis"
+version = "1.0.0"
+description = "FFmpeg-based video analysis: GOP extraction, motion vector visualization, and rotating overlay"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8.0",
+    "pandas>=2.1.0",
+]
+
+[project.scripts]
+ffmpeg-analysis = "src.main:main"
+
+[tool.uv]
+dev-dependencies = [
+    "pytest>=7.4.0",
+]
